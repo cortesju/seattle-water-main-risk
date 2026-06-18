@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en">
+	<Esri>
+		<CreaDate>20251120</CreaDate>
+		<CreaTime>00403800</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<DataProperties><lineage><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Data Management Tools.tbx\AddField" Date="20251120" Time="165526">AddField Water_Mains PIPE_AGE LONG # # # # NULLABLE NON_REQUIRED #</Process><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Data Management Tools.tbx\AddField" Date="20251120" Time="170257">AddField Water_Mains DIAM_MM DOUBLE # # # # NULLABLE NON_REQUIRED #</Process><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Data Management Tools.tbx\AddField" Date="20251120" Time="170258">AddField Water_Mains DEPTH_M DOUBLE # # # # NULLABLE NON_REQUIRED #</Process><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Data Management Tools.tbx\AddField" Date="20251120" Time="170258">AddField Water_Mains RISK_SIM DOUBLE # # # # NULLABLE NON_REQUIRED #</Process><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Data Management Tools.tbx\AddField" Date="20251120" Time="170259">AddField Water_Mains RISK_RANK LONG # # # # NULLABLE NON_REQUIRED #</Process><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Data Management Tools.tbx\AddField" Date="20251120" Time="170300">AddField Water_Mains TOP1PCT SHORT # # # # NULLABLE NON_REQUIRED #</Process></lineage></DataProperties></Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Water Mains </resTitle>
+		</idCitation>
+		<idAbs>
+		</idAbs>
+		<idCredit>
+		</idCredit>
+		<idPurp>
+		</idPurp>
+		<resConst>
+			<Consts>
+				<useLimit>
+				</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+</metadata>
